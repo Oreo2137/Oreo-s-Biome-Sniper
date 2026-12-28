@@ -1,0 +1,7 @@
+Very important announcement 
+
+The only current way of adding your token is by QR code 
+discord broke the library so thats the only way to get a working token as of right now 
+token from browser MIGHT not work and may instantly get invalidated
+
+lorem ipsum or something
